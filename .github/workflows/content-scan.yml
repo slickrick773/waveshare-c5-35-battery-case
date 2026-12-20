@@ -1,0 +1,27 @@
+# Written by fleet-guards (install.py ci); change it there, not here.
+# The server-side copy of the fleet guard's record rules. A local hook can be
+# skipped; this runs on GitHub for everything a push or pull request adds.
+name: Content scan
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check what this push adds
+        env:
+          BEFORE: ${{ github.event.before }}
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          UPSTREAM: ''
+        run: python3 .github/content_scan.py
