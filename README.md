@@ -5,7 +5,6 @@ A deeper 3D-printed back that adds room for a 3000 mAh battery, a speaker and tw
 **The three buttons are a separate part.** Print `WS35_Keypad_TPU.3mf` in TPU with a 0.4 mm nozzle. The case has only openings without it.
 
 <img src="WS35%20V8.13%20Translucent%20-%200.8%20mm%20nozzle/Photos/1%20Front%20-%20V8.13%20neon%20green.jpg" alt="Translucent V8.13 in Prusament PETG Transparent Neon Green" width="300">
-
 <img src="WS35%20V8.9%20Opaque%20-%200.4%20mm%20nozzle/Photos/1%20Front%20-%20V8.9%20opaque%20gray.jpg" alt="Opaque V8.9 in gray PETG" width="300">
 
 ## Pick a version
