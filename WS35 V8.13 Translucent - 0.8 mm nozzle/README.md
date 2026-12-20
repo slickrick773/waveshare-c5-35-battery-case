@@ -47,7 +47,7 @@ Inside the translucent gray case, with the battery and both antenna cables in:
 | 4 × rubber hole plugs | [uxcell black rubber stoppers, 32-pack](https://www.amazon.com/dp/B0D3TJVD7D), sold for 4 to 4.3 mm holes. They push into the four screw wells and are the feet on this build. No adhesive |
 | 4 × 90° header pins | They carry the GPS wires into the board's GPIO header |
 | Heat-shrink tubing | Thin; it covers each soldered pin |
-| Thin double-sided tape | Holds the GPS module. The build used [Pimoys clear double-sided phone repair tape](https://www.amazon.com/dp/B08HK21CHQ), 2 mm and 3 mm rolls |
+| Thin double-sided tape | Holds the GPS module, and the battery in its pocket. The build used [Pimoys clear double-sided phone repair tape](https://www.amazon.com/dp/B08HK21CHQ), 2 mm and 3 mm rolls |
 
 **SMA and RP-SMA are not the same.** They screw together but do not connect. Two holes never touch, so the signal is mostly lost; two pins collide and can damage the jack. Each joint needs one pin and one hole: check both before you buy. If your Wi-Fi antenna has a centre pin (SMA male), use a U.FL to SMA female pigtail instead.
 
@@ -97,7 +97,7 @@ Tips:
 4. **Fit the antenna jacks** from the inside, through the two holes at the antenna end. Lock washer and nut go outside. Tighten until the jack cannot spin.
 5. **Seat the keypad** in the three button openings from the inside, keys pointing out.
 6. **Place the speaker** in its frame, grille down over the slots.
-7. **Place the battery** in its pocket, against the button wall. The pocket is snug: 65.0 mm long.
+7. **Place the battery** in its pocket, against the button wall. The pocket is snug: 65.0 mm long. A strip of double-sided tape under it keeps it in place.
 8. **Connect** the speaker to SPK and the battery to BAT; check the battery's red and black against the board's markings first. Plug the Wi-Fi pigtail into the radio module, where the stock antenna was, and the GPS pigtail into the LC76G, where its ceramic antenna was.
 9. **Close it,** USB-C toward the USB opening. Check that no wire is pinched.
 10. **Screw it shut** with the four stock screws. Snug only.

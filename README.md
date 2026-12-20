@@ -72,7 +72,7 @@ The 3MF files are Bambu Studio projects for the Bambu Lab P2S, with the settings
 | 4 × rubber hole plugs | [uxcell black rubber stoppers, 32-pack](https://www.amazon.com/dp/B0D3TJVD7D), sold for 4 to 4.3 mm holes. They push into the four screw wells and are the feet on this build. No adhesive |
 | 4 × 90° header pins | They carry the GPS wires into the board's GPIO header |
 | Heat-shrink tubing | Thin; it covers each soldered pin |
-| Thin double-sided tape | Holds the GPS module. The build used [Pimoys clear double-sided phone repair tape](https://www.amazon.com/dp/B08HK21CHQ), 2 mm and 3 mm rolls |
+| Thin double-sided tape | Holds the GPS module, and the battery in its pocket. The build used [Pimoys clear double-sided phone repair tape](https://www.amazon.com/dp/B08HK21CHQ), 2 mm and 3 mm rolls |
 
 **SMA and RP-SMA are not the same.** They screw together but do not connect. Two holes never touch, so the signal is mostly lost; two pins collide and can damage the jack. Each joint needs one pin and one hole: check both before you buy. If your Wi-Fi antenna has a centre pin (SMA male), use a U.FL to SMA female pigtail instead.
 
@@ -97,7 +97,7 @@ For the translucent case, keep the Bambu PETG Translucent preset. Generic PETG p
 4. Fit the antenna jacks from the inside. Lock washer and nut go outside.
 5. Press the keypad into the button openings from the inside, keys pointing out.
 6. Put the speaker in its frame, grille down over the slots.
-7. Put the battery in its pocket, against the button wall.
+7. Put the battery in its pocket, against the button wall. A strip of double-sided tape under it keeps it in place.
 8. Connect the speaker (SPK) and the battery (BAT). Check the battery's polarity first. Plug the Wi-Fi pigtail into the radio module, where the stock antenna was, and the GPS pigtail into the LC76G.
 9. Close the case, USB-C toward the USB opening, with no wire pinched.
 10. Fit the four stock screws. Snug only.
